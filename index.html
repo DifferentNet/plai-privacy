@@ -41,7 +41,7 @@
 <h2>1. Summary</h2>
 <ul>
   <li>The App does <strong>not require an account</strong> and does not ask you for your name, email, or other directly identifying information.</li>
-  <li>Your game progress is stored <strong>locally on your device</strong>. On Android, while <strong>cloud save</strong> is on, a copy of your village is also kept in your own Google Play Games account so it can come back on a new phone (see section 8). The only other game data that leaves your device is your leaderboard scores and, on Android, your achievement progress, and only through Google Play Games on Android or Apple Game Center on iPhone (see below).</li>
+  <li>Your game progress is stored <strong>locally on your device</strong>. While <strong>cloud save</strong> is on, a copy of your village is also kept in your own Google Play Games account (Android) or iCloud account (iPhone) so it can come back on a new phone (see section 8). The only other game data that leaves your device is your leaderboard scores and, on Android, your achievement progress, and only through Google Play Games on Android or Apple Game Center on iPhone (see below).</li>
   <li>The App shows ads through <strong>Google AdMob</strong>, which collects certain device data (including your advertising ID) to serve and measure ads.</li>
   <li>The App uses <strong>Google Analytics for Firebase</strong> to count app opens and sessions so we can see how the game is performing. This is aggregate usage measurement, not a profile of you.</li>
   <li>On Android, if you have a <strong>Google Play Games</strong> profile, the App signs in to it so your best scores (biggest fish, longest chain, total stars and village age) can appear on the game's leaderboards and your in-game achievements on your Play Games profile. On iPhone, the same scores go to <strong>Apple Game Center</strong> if you are signed in to it.</li>
@@ -60,13 +60,13 @@
   <li><strong>Approximate (coarse) location</strong> derived from your IP address, as used by the advertising and analytics services.</li>
   <li><strong>Leaderboard scores, achievement progress (Android) and your Play Games or Game Center profile</strong> (only if you use Google Play Games on Android or Game Center on iPhone): see section 6.</li>
   <li><strong>Purchase information</strong> (only if you buy the Village Patron): see section 7.</li>
-  <li><strong>Your saved village</strong> (Android, only while cloud save is on and you are signed in to Google Play Games): see section 8.</li>
+  <li><strong>Your saved village</strong> (only while cloud save is on, in Google Play Games on Android when you are signed in to it, or in iCloud on iPhone): see section 8.</li>
 </ul>
 <p>
   Your game data (level progress, in-game currency, settings) is stored locally on your device and
   is not transmitted to us. The exceptions are the four leaderboard scores and, on Android, the achievement progress described in
   section 6, which are sent to Google Play Games (Android) or Apple Game Center (iPhone) when you are signed in to it, and,
-  on Android, the copy of your village that cloud save keeps in your Google Play Games account (section 8).
+  the copy of your village that cloud save keeps in your Google Play Games account on Android or your iCloud account on iPhone (section 8).
 </p>
 
 <h2>3. How Information Is Used</h2>
@@ -192,7 +192,7 @@
   are requested through Google Play or Apple.
 </p>
 
-<h2>8. Cloud save (Google Play Games on Android)</h2>
+<h2>8. Cloud save (Google Play Games on Android, iCloud on iPhone)</h2>
 <p>
   On Android, the App keeps a copy of your village in <strong>Google Play Games</strong> (its Saved Games
   service), so your village comes back on a new phone or after you reinstall the App. The copy is saved
@@ -211,6 +211,16 @@
   You can turn cloud save off at any time in the App's Settings, which stops this device from saving to
   it. A copy already saved stays in your Play Games account until you delete it, which you can do through
   your Play Games profile or your Google Account.
+</p>
+<p>
+  On iPhone, the App keeps the same copy of your village in <strong>iCloud</strong> (its key-value
+  storage), in your own Apple Account, so your village comes back on a new iPhone or after you reinstall
+  the App. It is saved only while you are signed in to iCloud on the device and cloud save is on. It holds
+  the same village progress and village name described above, and your settings again stay on each device.
+  We do not receive this copy: Apple stores it for you under the
+  <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.
+  You can turn cloud save off at any time in the App's Settings. A copy already saved stays in your iCloud
+  account, and resetting your progress in the App replaces it with your new village.
 </p>
 
 <h2>9. Consent (EEA, UK, and Switzerland)</h2>
@@ -234,7 +244,7 @@
   described in their policies. Analytics data is processed by Google as our analytics provider, and
   aggregate results may be shared with Google's advertising services so we can measure which marketing
   channels bring people who actually play the game. On Android, leaderboard scores go to Google Play
-  Games and are shown to other players only as your Play Games profile visibility allows; on iPhone, they go to Apple Game Center and are shown as your Game Center settings allow. On Android, the copy of your village that cloud save keeps is stored by Google Play Games in your own account and is not shown to other players. We may also disclose information if required by law
+  Games and are shown to other players only as your Play Games profile visibility allows; on iPhone, they go to Apple Game Center and are shown as your Game Center settings allow. The copy of your village that cloud save keeps is stored in your own account, by Google Play Games on Android or by iCloud on iPhone, and is not shown to other players. We may also disclose information if required by law
   or to protect our rights and the safety of users.
 </p>
 
@@ -243,8 +253,8 @@
   We do not store your personal data on our own servers. Data processed by Google for advertising and
   analytics is retained according to Google's policies; analytics event data is retained for a limited
   period set in our Google Analytics configuration. Game progress stored on your device remains until you
-  delete the App or clear its data. A cloud save stays in your Google Play Games account until you delete
-  it there (see section 8).
+  delete the App or clear its data. A cloud save stays in your Google Play Games account (Android) or iCloud
+  account (iPhone) until you delete or replace it (see section 8).
 </p>
 
 <h2>12. Children's Privacy</h2>
